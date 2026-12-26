@@ -8,7 +8,16 @@ export default defineConfig({
     starlight({
       title: 'Cinema Manual',
       description: 'How to film ASKA with the Cinema mod.',
-      customCss: ['./src/styles/manual.css'],
+      logo: { src: './src/assets/mark.svg', alt: '' },
+      customCss: [
+        '@fontsource-variable/alegreya',
+        '@fontsource-variable/source-sans-3',
+        './src/styles/manual.css',
+      ],
+      components: {
+        ThemeProvider: './src/components/ThemeProvider.astro',
+        ThemeSelect: './src/components/ThemeSelect.astro',
+      },
       social: [
         {
           icon: 'github',
