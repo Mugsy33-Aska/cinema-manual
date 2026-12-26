@@ -1,0 +1,62 @@
+---
+title: Film your first shot
+description: Place a camera, save its view, and switch to it while you play.
+---
+
+import { Steps } from "@astrojs/starlight/components";
+import Clip from "../../components/Clip.astro";
+
+You place a camera in **setup**, and then run it with a key while you play. The keys on this page are the defaults.
+
+## Place the camera
+
+<Steps>
+
+1. Load your world and stand where you want to film.
+
+2. Press <kbd>Insert</kbd> to open setup. In single-player, the world stops while you work.
+
+3. Fly to the view you want. Hold the right mouse button to look around.
+
+4. Click **Set camera** in the bar at the bottom. This saves the view to Camera 1.
+
+5. Press <kbd>Insert</kbd> again to close setup.
+
+</Steps>
+
+![Setup in ASKA, with the panel at the left and the Set camera bar at the bottom](../../assets/placeholder-setup-panel.svg)
+
+### Keys for flying
+
+| Key | What it does |
+| --- | --- |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Fly forward, left, back, and right |
+| <kbd>E</kbd> and <kbd>Q</kbd> | Fly up and down |
+| Right mouse button, held | Look around |
+| <kbd>Left Shift</kbd>, held | Fly five times faster |
+| <kbd>Left Ctrl</kbd>, held | Fly five times slower |
+| <kbd>R</kbd> | Go back to the view where setup opened |
+
+## Run the camera
+
+Hold <kbd>Right Ctrl</kbd> and press <kbd>1</kbd> on the keypad. The view moves from the game camera to Camera 1, and you keep control of your character.
+
+Press the same keys again to go back to the game camera.
+
+:::tip
+<kbd>Home</kbd> also switches between the game camera and the last camera you used.
+:::
+
+## Change how it moves
+
+Open setup again and choose a **Movement** on the panel:
+
+| Movement | What the camera does |
+| --- | --- |
+| **Stay** | Keeps its place |
+| **Follow** | Moves with your character |
+| **Orbit** | Circles your character |
+
+A new camera starts on **Follow**.
+
+<Clip file="placeholder-orbit.mp4" caption="Placeholder: a camera on Orbit circles its subject." />

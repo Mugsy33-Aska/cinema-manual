@@ -1,0 +1,32 @@
+---
+// Every clip in the manual goes through this component, so a move to another host changes only this file and the addresses.
+interface Props {
+	/** File name in public/clips. */
+	file: string;
+	/** What the clip shows, for the caption and for screen readers. */
+	caption: string;
+}
+
+const { file, caption } = Astro.props;
+const source = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/clips/${file}`;
+---
+
+<figure>
+	<video src={source} aria-label={caption} autoplay loop muted playsinline controls></video>
+	<figcaption>{caption}</figcaption>
+</figure>
+
+<style>
+	video {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: 0.5rem;
+	}
+
+	figcaption {
+		margin-top: 0.5rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+</style>
