@@ -1,9 +1,119 @@
-kbd {
+/* Birch and linen for the page, bark for text, moss for links, and ochre only for ornament, because it is too light for text. */
+:root[data-theme="light"],
+[data-theme="light"] ::backdrop {
+	--manual-ochre: #b5832f;
+
+	--sl-color-white: #2b2118;
+	--sl-color-gray-1: #3a2e23;
+	--sl-color-gray-2: #463a2e;
+	--sl-color-gray-3: #6b5c4b;
+	--sl-color-gray-4: #8a7965;
+	--sl-color-gray-5: #d3c6b0;
+	--sl-color-gray-6: #efe8da;
+	--sl-color-gray-7: #f5f0e5;
+	--sl-color-black: #fcfaf5;
+
+	--sl-color-accent-low: #e3e9d3;
+	--sl-color-accent: #4f6b2f;
+	--sl-color-accent-high: #33471d;
+
+	/* The note box. */
+	--sl-color-blue-low: #e4ebed;
+	--sl-color-blue: #5b7f8c;
+	--sl-color-blue-high: #2c4853;
+	/* The tip box. */
+	--sl-color-purple-low: #e8edda;
+	--sl-color-purple: #6f8a48;
+	--sl-color-purple-high: #33471d;
+
+	--sl-color-hairline: var(--sl-color-gray-6);
+	--sl-color-hairline-shade: var(--sl-color-gray-5);
+	--sl-color-backdrop-overlay: hsla(33, 25%, 20%, 0.5);
+}
+
+:root {
+	--sl-font: "Source Sans 3 Variable";
+	--manual-font-headings: "Alegreya Variable", Georgia, serif;
+	--sl-text-base: 1.0625rem;
+}
+
+h1,
+h2,
+h3,
+.site-title,
+.starlight-aside__title {
+	font-family: var(--manual-font-headings);
+}
+
+/* Two uneven cut lines under the header, like those around the game's logo. */
+header.header {
+	border-bottom: 0;
+}
+
+header.header::after {
+	content: "";
+	position: absolute;
+	inset-inline: 0;
+	bottom: -3px;
+	height: 9px;
+	background: url("../assets/rule-carved.svg") 0 0 / 1200px 9px repeat-x;
+	pointer-events: none;
+}
+
+/* It divides the icons from the theme menu, which the manual does not have. */
+.social-icons::after {
+	display: none;
+}
+
+/* A diamond on a tapering line, as in the game's menus, in place of the line under the page title. */
+.content-panel + .content-panel {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.content-panel:has(> .sl-container > h1) {
+	padding-bottom: 1.25rem;
+}
+
+.content-panel h1::after {
+	content: "";
+	display: block;
+	width: min(20rem, 100%);
+	height: 1rem;
+	margin-top: 0.75rem;
+	background: url("../assets/rule-diamond.svg") 0 50% / 20rem 1rem no-repeat;
+}
+
+/* The open page in the menu has one slanted end, like the game's bars. */
+.sidebar-content a[aria-current="page"] {
+	border-radius: 0.2rem 0 0 0.2rem;
+	clip-path: polygon(0 0, 100% 0, calc(100% - 0.7rem) 100%, 0 100%);
+}
+
+.sl-markdown-content ul:not([role="list"], .sl-steps) > li::marker {
+	content: "\25C6\00A0\00A0";
+	color: var(--manual-ochre);
+	font-size: 0.6em;
+}
+
+.sl-markdown-content thead th {
+	border-bottom: 2px solid var(--manual-ochre);
+}
+
+.sl-markdown-content :is(img, video) {
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.35rem;
+}
+
+.sl-markdown-content kbd {
 	padding: 0.1em 0.45em;
 	border: 1px solid var(--sl-color-gray-4);
 	border-bottom-width: 2px;
 	border-radius: 0.25rem;
-	background: var(--sl-color-gray-6);
-	font-size: 0.85em;
+	background: var(--sl-color-gray-7);
+	color: var(--sl-color-white);
+	font-family: inherit;
+	font-size: 0.88em;
+	font-weight: 600;
 	white-space: nowrap;
 }
