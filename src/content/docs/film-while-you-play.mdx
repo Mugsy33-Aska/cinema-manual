@@ -1,0 +1,55 @@
+---
+title: Film while you play
+description: Switch cameras, steer your character, and move a running camera.
+---
+
+import Placeholder from "../../components/Placeholder.astro";
+
+A camera that films while you play is a **running** camera. You keep control of your character the whole time, whatever the camera's subject is.
+
+## Switch cameras
+
+| Key | What it does |
+| --- | --- |
+| A camera's key | Runs that camera |
+| <kbd>Home</kbd> | Goes to the game camera |
+
+Cameras 1 to 5 start with <kbd>Right Ctrl</kbd> and <kbd>1</kbd> to <kbd>5</kbd> on the keypad.
+
+The view glides from one camera to the next in 1 second. Change **Transition time** on the **Settings** tab to make it slower. Set it to 0 for a hard cut.
+
+<Placeholder kind="Clip" shows="The view switches between two cameras." />
+
+## Steer your character
+
+While a camera runs, the movement keys steer your character from their own point of view:
+
+| Key | What it does |
+| --- | --- |
+| <kbd>W</kbd> | Go forward |
+| <kbd>S</kbd> | Back up |
+| <kbd>A</kbd> and <kbd>D</kbd> | Turn left and right |
+
+The mouse does not steer. **Turn speed** on the **Settings** tab sets how fast <kbd>A</kbd> and <kbd>D</kbd> turn.
+
+<Placeholder kind="Clip" shows="Your character walks and turns while a camera films from the front." />
+
+## Move a running camera
+
+| Control | On Follow | On Orbit |
+| --- | --- | --- |
+| Mouse wheel | Closer or farther | Closer or farther |
+| <kbd>Up</kbd> and <kbd>Down</kbd> | Higher or lower | Higher or lower |
+| <kbd>Left</kbd> and <kbd>Right</kbd> | Around the subject | Slower or faster circles |
+
+These changes are saved to the camera. A camera with **Movement** on **Fixed** does not move.
+
+<Placeholder kind="Clip" shows="A camera on Follow moves around the subject and closer to it." />
+
+## Hide the game's HUD
+
+Turn off **Show game HUD** at the bottom of the setup panel. The game's own keys, <kbd>Shift</kbd> and <kbd>F2</kbd>, do the same while you play.
+
+## Open setup during a shot
+
+If you open setup while a camera runs, setup starts from that camera's view. Press <kbd>Insert</kbd> to save your changes and film from the selected camera. Press <kbd>Home</kbd> or <kbd>Escape</kbd> to go to the game camera instead. See [Leave setup](../save-and-organize-cameras/#leave-setup).

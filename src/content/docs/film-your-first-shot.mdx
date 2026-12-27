@@ -4,59 +4,38 @@ description: Place a camera, save its view, and switch to it while you play.
 ---
 
 import { Steps } from "@astrojs/starlight/components";
-import Clip from "../../components/Clip.astro";
+import Placeholder from "../../components/Placeholder.astro";
 
-You place a camera in **setup**, and then run it with a key while you play. The keys on this page are the defaults.
+You place a camera in **setup**, and then run it with a key while you play. The keys in this manual are the defaults.
 
 ## Place the camera
 
 <Steps>
 
-1. Load your world and stand where you want to film.
+1. Press <kbd>Insert</kbd> to open setup. In single-player, the world stops while you work.
 
-2. Press <kbd>Insert</kbd> to open setup. In single-player, the world stops while you work.
+2. Fly to the view you want with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Hold the right mouse button to look around.
 
-3. Fly to the view you want. Hold the right mouse button to look around.
-
-4. Click **Set camera** in the bar at the bottom. This saves the view to Camera 1.
-
-5. Press <kbd>Insert</kbd> again to close setup.
+3. Press <kbd>Insert</kbd> again. This saves the view to Camera 1, closes setup, and films from Camera 1.
 
 </Steps>
 
-![Setup in ASKA, with the panel at the left and the Set camera bar at the bottom](../../assets/placeholder-setup-panel.svg)
+You now play with Camera 1 on screen, and you keep control of your character. Press <kbd>Home</kbd> to go back to the game camera.
 
-### Keys for flying
+<Placeholder kind="Screenshot" shows="Setup, with the panel at the left and the bar at the bottom." />
 
-| Key | What it does |
-| --- | --- |
-| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Fly forward, left, back, and right |
-| <kbd>E</kbd> and <kbd>Q</kbd> | Fly up and down |
-| Right mouse button, held | Look around |
-| <kbd>Left Shift</kbd>, held | Fly five times faster |
-| <kbd>Left Ctrl</kbd>, held | Fly five times slower |
-| <kbd>R</kbd> | Go back to the view where setup opened |
+[Fly the free camera](../fly-the-free-camera/) lists every key for flying.
 
-## Run the camera
+## Run the camera again
 
-Hold <kbd>Right Ctrl</kbd> and press <kbd>1</kbd> on the keypad. The view moves from the game camera to Camera 1, and you keep control of your character.
+Hold <kbd>Right Ctrl</kbd> and press <kbd>1</kbd> on the keypad. The view moves from the game camera to Camera 1. <kbd>Home</kbd> always takes you back.
 
-Press the same keys again to go back to the game camera.
+<Placeholder kind="Clip" shows="The view moves from the game camera to Camera 1 while the subject walks." />
 
-:::tip
-<kbd>Home</kbd> also switches between the game camera and the last camera you used.
-:::
+## What the camera saved
 
-## Change how it moves
+What a camera films is its **subject**. A new camera films your character, and you can [choose another subject](../choose-what-to-film/), such as a villager or a building.
 
-Open setup again and choose a **Movement** on the panel:
+The camera saved its place around the subject, not a spot on the map. If the subject crosses the village and you run Camera 1 there, it films the subject from the same side and distance.
 
-| Movement | What the camera does |
-| --- | --- |
-| **Stay** | Keeps its place |
-| **Follow** | Moves with your character |
-| **Orbit** | Circles your character |
-
-A new camera starts on **Follow**.
-
-<Clip file="placeholder-orbit.mp4" caption="Placeholder: a camera on Orbit circles its subject." />
+A new camera moves with the subject and keeps it in the middle of the picture. To change that, see [Choose how a camera moves](../choose-how-a-camera-moves/).

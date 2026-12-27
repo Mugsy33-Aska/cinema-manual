@@ -1,0 +1,38 @@
+---
+title: Keys
+description: Every default key, and where to change it.
+---
+
+## While you play
+
+| Key | What it does | Setting |
+| --- | --- | --- |
+| <kbd>Insert</kbd> | Open setup | `SetupKey` |
+| <kbd>Home</kbd> | Go to the game camera | `GameCameraKey` |
+| <kbd>Right Ctrl</kbd> + keypad <kbd>1</kbd> to <kbd>5</kbd> | Run Cameras 1 to 5 | **Key** on the panel |
+| Mouse wheel | Move the running camera closer or farther | None |
+| <kbd>Left</kbd> and <kbd>Right</kbd> | Move it around the subject, or change its speed on Orbit | `LeftKey`, `RightKey` in `[Cameras]` |
+| <kbd>Up</kbd> and <kbd>Down</kbd> | Raise or lower it | `UpKey`, `DownKey` in `[Cameras]` |
+
+## In setup
+
+| Key | What it does | Setting |
+| --- | --- | --- |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Fly | `ForwardKey`, `LeftKey`, `BackKey`, `RightKey` in `[Camera]` |
+| <kbd>E</kbd> and <kbd>Q</kbd> | Fly up and down | `UpKey`, `DownKey` in `[Camera]` |
+| Right mouse button, held | Look around | `AimKey` |
+| <kbd>Left Shift</kbd>, held | Fly five times faster | `FasterKey` |
+| <kbd>Left Ctrl</kbd>, held | Fly five times slower | `SlowerKey` |
+| <kbd>R</kbd> | Go back to the view where setup opened | `ResetCameraKey` |
+| <kbd>H</kbd> | Hide or show the panel | `HidePanelKey` |
+| <kbd>Insert</kbd> | Save the view and film from the selected camera | `SetupKey` |
+| <kbd>Home</kbd> | Drop a view that is not set and go to the game camera | `GameCameraKey` |
+| <kbd>Escape</kbd> | The same as <kbd>Home</kbd>. If the camera list is open, a field is active, or the **Key** button waits, it ends only that. | `CloseSetupKey` |
+
+A camera's key selects that camera in setup. The wheel and the arrow keys move the camera that shows, as they do in play. That change is not saved until you click **Set camera** or press <kbd>Insert</kbd>. A change of the orbit speed is saved at once.
+
+## Change a key
+
+You change a camera's key [on the panel](../save-and-organize-cameras/#give-a-camera-a-key). The other keys are in Cinema's settings file, `BepInEx\config\mugsy33.cinema.cfg`, in your ASKA folder. Close the game before you edit it.
+
+Cinema reads each key by its place on a US keyboard. On another layout, use the name of the US key in the same place.

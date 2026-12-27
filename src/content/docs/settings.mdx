@@ -1,0 +1,56 @@
+---
+title: Settings
+description: Every setting, its range, and its default.
+---
+
+import Placeholder from "../../components/Placeholder.astro";
+
+Cinema keeps all settings between worlds and game sessions, except where this page says otherwise.
+
+## Settings for one camera
+
+These are on the **Cameras** tab, and each camera has its own.
+
+| Setting | Range | Default |
+| --- | --- | --- |
+| **Name** | Up to 24 characters | Empty |
+| **Key** | Any key Cinema does not use | <kbd>Right Ctrl</kbd> + keypad <kbd>1</kbd> to <kbd>5</kbd> for Cameras 1 to 5 |
+| **Subject** | A character or a fixed place | Your character, again in each world |
+| **Movement** | Fixed, Follow, Orbit | Follow |
+| **Aim** | Track, Fixed | Track |
+| **Orbit speed** | 1 to 1080° a second | 15° a second |
+| **Orbit direction** | Clockwise, Counterclockwise | Clockwise |
+| **Distance** | 1 to 100 m | 9 m |
+| **Height** | -10 to 50 m | 1.5 m |
+| **Angle** | 0 to 359° | 180°, in front of the subject |
+| **Camera smoothing** | 0 to 2 s | 0.3 s |
+| **Aim height** | 0 to 10 m | 1.2 m |
+| **Field of view** | 10 to 100° | The game's |
+| **Objects pull in** | On, off | On |
+| **Objects in the way** | Solid, Dithered | Solid |
+
+## Settings for all cameras
+
+These are on the **Settings** tab.
+
+| Setting | Range | Default |
+| --- | --- | --- |
+| **Flight smoothing** | 0 to 2 s | 0.1 s |
+| **Look smoothing** | 0 to 2 s | 0.1 s |
+| **Range limit** | 10 to 10000 m | 400 m |
+| **Stop at surfaces** | On, off | On |
+| **Turn speed** | 30 to 360° a second | 120° a second |
+| **Transition time** | 0 to 5 s | 1 s |
+
+<Placeholder kind="Screenshot" shows="The Settings tab." />
+
+## Switches at the bottom of the panel
+
+| Switch | What it does |
+| --- | --- |
+| **Run the world** | Lets the world run while setup is open. It is off each time you open setup. |
+| **Show game HUD** | Shows or hides the game's HUD, in setup and in play |
+
+## The settings file
+
+The file is `BepInEx\config\mugsy33.cinema.cfg` in your ASKA folder. It holds everything above except the subject and the two switches. It also holds [the other keys](../keys/#change-a-key), and `Enabled`, which turns all of Cinema off. Close the game before you edit it.

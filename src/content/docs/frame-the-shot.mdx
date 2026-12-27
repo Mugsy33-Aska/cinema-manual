@@ -1,0 +1,44 @@
+---
+title: Frame the shot
+description: Set the distance, height, angle, and zoom, and deal with objects in the way.
+---
+
+import Placeholder from "../../components/Placeholder.astro";
+
+You can frame a shot by flying, or set exact values on the **Cameras** tab. The view changes as you move a slider. Click **Set camera** to save it and stay in setup, or press <kbd>Insert</kbd> to save it and film.
+
+:::tip
+Click the number beside a slider to type a value. You can also scroll the mouse wheel over a row to change it in small steps.
+:::
+
+## Position
+
+Click the **Position** row to open its sliders.
+
+| Setting | What it changes |
+| --- | --- |
+| **Distance** | How far the camera is from the subject |
+| **Height** | How high the camera is above the subject's feet |
+| **Angle** | Where the camera is around the subject. 0° is behind, 90° is to the right, and 180° is in front. |
+| **Camera smoothing** | How gently the camera moves when one of these values changes |
+
+<Placeholder kind="Screenshot" shows="The Position row open, with its four sliders." />
+
+## Aim height and zoom
+
+**Aim height** is how high above the subject's feet the camera looks. Raise it for a face, and lower it to show more ground.
+
+**Field of view** zooms. A lower value zooms in, and a higher value shows more of the scene. Click **Use game's field of view** to go back to the game's own value.
+
+<Placeholder kind="Screenshot" shows="The same scene with a narrow and a wide field of view." />
+
+## Objects in the way
+
+**Objects pull in** moves the camera closer when a building or boulder hides the subject. Turn it off to let objects hide the subject. Trees never move the camera. A camera with **Movement** on **Fixed** never moves in, so this switch does not show for it.
+
+**Objects in the way** sets how trees, bushes, and grass look when they stand in front of the subject:
+
+- **Solid** draws them whole.
+- **Dithered** draws holes in them, as the game does.
+
+<Placeholder kind="Screenshot" shows="A tree in front of the subject, drawn Solid and drawn Dithered." />
