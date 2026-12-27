@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Cinema Manual',
-      description: 'How to film ASKA with the Cinema mod.',
+      description: 'How to set up cinematic shots in ASKA with the Cinema mod.',
       logo: { src: './src/assets/mark.svg', alt: '' },
       customCss: [
         '@fontsource-variable/alegreya',
@@ -29,7 +29,7 @@ export default defineConfig({
         { label: 'Contents', link: '/' },
         {
           label: 'Getting started',
-          items: ['film-your-first-shot'],
+          items: ['set-up-your-first-shot'],
         },
         {
           label: 'Set up a shot',
@@ -37,13 +37,13 @@ export default defineConfig({
             'fly-the-free-camera',
             'save-and-organize-cameras',
             'choose-how-a-camera-moves',
-            'choose-what-to-film',
+            'choose-a-subject',
             'frame-the-shot',
           ],
         },
         {
-          label: 'Film',
-          items: ['film-while-you-play', 'film-a-frozen-moment'],
+          label: 'Use your shots',
+          items: ['use-your-cameras-while-you-play', 'freeze-a-moment'],
         },
         {
           label: 'Reference',
