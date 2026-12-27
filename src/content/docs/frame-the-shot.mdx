@@ -3,7 +3,12 @@ title: Frame the shot
 description: Set the distance, height, angle, and zoom, and deal with objects in the way.
 ---
 
-import Placeholder from "../../components/Placeholder.astro";
+import Shot from "../../components/Shot.astro";
+import positionSliders from "../../assets/position-sliders.webp";
+import narrow from "../../assets/field-of-view-25.webp";
+import wide from "../../assets/field-of-view-80.webp";
+import solid from "../../assets/tree-solid.webp";
+import dithered from "../../assets/tree-dithered.webp";
 
 You can frame a shot by flying, or set exact values on the **Cameras** tab. The view changes as you move a slider. Click **Set camera** to save it and stay in setup, or press <kbd>Insert</kbd> to save it and film.
 
@@ -22,7 +27,7 @@ Click the **Position** row to open its sliders.
 | **Angle** | Where the camera is around the subject. 0° is behind, 90° is to the right, and 180° is in front. |
 | **Camera smoothing** | How gently the camera moves when one of these values changes |
 
-<Placeholder kind="Screenshot" shows="The Position row open, with its four sliders." />
+<Shot pictures={[{ image: positionSliders }]} caption="The Position row is open and shows its four sliders." width={420} />
 
 ## Aim height and zoom
 
@@ -30,7 +35,13 @@ Click the **Position** row to open its sliders.
 
 **Field of view** zooms. A lower value zooms in, and a higher value shows more of the scene. Click **Use game's field of view** to go back to the game's own value.
 
-<Placeholder kind="Screenshot" shows="The same scene with a narrow and a wide field of view." />
+<Shot
+	pictures={[
+		{ image: narrow, label: "25°" },
+		{ image: wide, label: "80°" },
+	]}
+	caption="The same camera with a narrow and a wide field of view."
+/>
 
 ## Objects in the way
 
@@ -41,4 +52,10 @@ Click the **Position** row to open its sliders.
 - **Solid** draws them whole.
 - **Dithered** draws holes in them, as the game does.
 
-<Placeholder kind="Screenshot" shows="A tree in front of the subject, drawn Solid and drawn Dithered." />
+<Shot
+	pictures={[
+		{ image: solid, label: "Solid" },
+		{ image: dithered, label: "Dithered" },
+	]}
+	caption="A tree stands between the camera and the subject."
+/>
