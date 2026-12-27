@@ -8,7 +8,7 @@ description: Every default key, and where to change it.
 | Key | What it does | Setting |
 | --- | --- | --- |
 | <kbd>Insert</kbd> | Open setup | `SetupKey` |
-| <kbd>Home</kbd> | Switch between the game camera and the last camera | `SwitchCameraKey` |
+| <kbd>Home</kbd> | Go to the game camera | `GameCameraKey` |
 | <kbd>Right Ctrl</kbd> + keypad <kbd>1</kbd> to <kbd>5</kbd> | Run Cameras 1 to 5 | **Key** on the panel |
 | Mouse wheel | Move the running camera closer or farther | None |
 | <kbd>Left</kbd> and <kbd>Right</kbd> | Move it around the subject, or change its speed on Orbit | `LeftKey`, `RightKey` in `[Cameras]` |
@@ -25,10 +25,11 @@ description: Every default key, and where to change it.
 | <kbd>Left Ctrl</kbd>, held | Fly five times slower | `SlowerKey` |
 | <kbd>R</kbd> | Go back to the view where setup opened | `ResetCameraKey` |
 | <kbd>H</kbd> | Hide or show the panel | `HidePanelKey` |
-| <kbd>Insert</kbd> | Close setup | `SetupKey` |
-| <kbd>Escape</kbd> | Close setup | `CloseSetupKey` |
+| <kbd>Insert</kbd> | Save the view and film from the selected camera | `SetupKey` |
+| <kbd>Home</kbd> | Drop a view that is not set and go to the game camera | `GameCameraKey` |
+| <kbd>Escape</kbd> | The same as <kbd>Home</kbd>. If the camera list is open, a field is active, or the **Key** button waits, it ends only that. | `CloseSetupKey` |
 
-A camera's key selects that camera in setup. The wheel and the arrow keys move the camera that shows, as they do in play. That change is not saved until you click **Set camera**. A change of the orbit speed is saved at once.
+A camera's key selects that camera in setup. The wheel and the arrow keys move the camera that shows, as they do in play. That change is not saved until you click **Set camera** or press <kbd>Insert</kbd>. A change of the orbit speed is saved at once.
 
 ## Change a key
 
