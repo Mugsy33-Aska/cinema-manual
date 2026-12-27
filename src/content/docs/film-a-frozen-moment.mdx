@@ -1,0 +1,53 @@
+---
+title: Film a frozen moment
+description: Stop the world and move the camera through it.
+---
+
+import { Steps } from "@astrojs/starlight/components";
+import Placeholder from "../../components/Placeholder.astro";
+
+In single-player, setup stops the world but not the camera. You can fly through a fight that stands still, or circle it.
+
+This does not work in multiplayer, because the world never stops there.
+
+## Fly through it
+
+<Steps>
+
+1. Press <kbd>Insert</kbd> at the moment you want to freeze.
+
+2. Turn off **Show game HUD** at the bottom of the panel.
+
+3. Raise **Flight smoothing** and **Look smoothing** on the **Settings** tab for a softer flight.
+
+4. Press <kbd>H</kbd> to hide the panel.
+
+5. Start your recording and fly. Hold <kbd>Left Ctrl</kbd> to fly slowly.
+
+</Steps>
+
+Press <kbd>H</kbd> to show the panel again, or <kbd>Insert</kbd> to close setup and let the world run.
+
+<Placeholder kind="Clip" shows="A flight through a stopped fight." />
+
+## Circle it
+
+A camera on **Orbit** keeps circling while the world stands still.
+
+<Steps>
+
+1. Press <kbd>Insert</kbd> at the moment you want to freeze.
+
+2. Select a camera, and set its **Movement** to **Orbit**.
+
+3. Set the **Orbit speed**.
+
+4. Press <kbd>H</kbd> to hide the panel.
+
+</Steps>
+
+If you fly, the camera leaves the circle. Click **Back to camera** to return to it.
+
+## Glide between cameras
+
+With the world stopped, press a camera's key. The view glides to that camera in the **Transition time**.

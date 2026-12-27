@@ -1,0 +1,42 @@
+---
+title: Fly the free camera
+description: Move through the world in setup to find a view.
+---
+
+import Placeholder from "../../components/Placeholder.astro";
+
+Setup gives you a **free camera**. You fly it to find a view, and then save that view to a camera.
+
+## Keys for flying
+
+| Key | What it does |
+| --- | --- |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Fly forward, left, back, and right |
+| <kbd>E</kbd> and <kbd>Q</kbd> | Fly up and down |
+| Right mouse button, held | Look around |
+| <kbd>Left Shift</kbd>, held | Fly five times faster |
+| <kbd>Left Ctrl</kbd>, held | Fly five times slower |
+| <kbd>R</kbd> | Go back to the view where setup opened |
+| <kbd>H</kbd> | Hide or show the panel |
+
+<Placeholder kind="Clip" shows="A smooth flight over a village." />
+
+## Make the flight smoother
+
+Open the **Settings** tab on the panel. The **Free camera** group has two sliders for this:
+
+- **Flight smoothing** sets how gently the camera starts and stops.
+- **Look smoothing** sets how gently it turns when you look around.
+
+Higher values give a softer flight. At 0 the camera reacts at once.
+
+## Go farther, or through the ground
+
+- **Range limit** is how far the camera can fly from where your character stood when you opened setup. It starts at 400 m.
+- **Stop at surfaces** keeps the camera above the ground and inside cave walls. Turn it off to fly through them.
+
+## Let the world run
+
+In single-player, opening setup stops the world. Turn on **Run the world** at the bottom of the panel to let it continue while you fly. It is off again the next time you open setup.
+
+In multiplayer the world always runs, so the switch is gray.

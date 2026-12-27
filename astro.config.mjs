@@ -31,6 +31,24 @@ export default defineConfig({
           label: 'Getting started',
           items: ['film-your-first-shot'],
         },
+        {
+          label: 'Set up a shot',
+          items: [
+            'fly-the-free-camera',
+            'save-and-organize-cameras',
+            'choose-how-a-camera-moves',
+            'choose-what-to-film',
+            'frame-the-shot',
+          ],
+        },
+        {
+          label: 'Film',
+          items: ['film-while-you-play', 'film-a-frozen-moment'],
+        },
+        {
+          label: 'Reference',
+          items: ['keys', 'settings', 'fix-a-problem'],
+        },
       ],
     }),
   ],

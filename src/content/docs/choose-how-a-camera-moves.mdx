@@ -1,0 +1,49 @@
+---
+title: Choose how a camera moves
+description: Stay, Follow, or Orbit, and where the camera looks.
+---
+
+import Clip from "../../components/Clip.astro";
+import Placeholder from "../../components/Placeholder.astro";
+
+Each camera has a **Movement** and an **Aim**. Both are in the **Shot** group on the **Cameras** tab. They act on the camera's **subject**, which is your character unless you [choose another one](../choose-what-to-film/).
+
+## Movement
+
+### Stay
+
+The camera keeps its place while the subject moves. Use it to film a character who walks past.
+
+The camera takes its place around the subject each time you run it. To film from the same spot every time, use a [fixed place](../choose-what-to-film/#film-a-fixed-place) as the subject.
+
+<Placeholder kind="Clip" shows="A camera on Stay turns to watch the character walk past." />
+
+### Follow
+
+The camera moves with the subject at the same distance. It also goes around with the subject when the subject turns. A new camera starts on **Follow**.
+
+<Placeholder kind="Clip" shows="A camera on Follow moves along beside the character." />
+
+### Orbit
+
+The camera circles the subject. Two more settings show on the panel:
+
+- **Orbit speed** is how fast it circles. It starts at 15° a second, which is one full circle in 24 seconds.
+- **Orbit direction** is clockwise or counterclockwise, as seen from above.
+
+<Clip file="placeholder-orbit.mp4" caption="Placeholder: a camera on Orbit circles its subject." />
+
+## Aim
+
+| Aim | Where the camera looks |
+| --- | --- |
+| **Track** | At the subject, which stays in the middle of the picture |
+| **Fixed** | In the direction of the view you flew to |
+
+Use **Fixed** when you want the subject away from the middle, or want to let them walk out of the picture.
+
+:::note
+On **Track**, the camera turns to the subject when you click **Set camera**, even if you flew to a view that looked elsewhere. Choose **Fixed** to keep that direction.
+:::
+
+<Placeholder kind="Clip" shows="The same walk filmed twice, with Track and with Fixed." />

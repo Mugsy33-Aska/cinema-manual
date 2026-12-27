@@ -1,0 +1,75 @@
+---
+title: Save and organize cameras
+description: Set a view, add and delete cameras, and give them names and keys.
+---
+
+import { Steps } from "@astrojs/starlight/components";
+import Placeholder from "../../components/Placeholder.astro";
+
+Cinema starts with one camera. You can add as many as you want, and they are there in every world you load.
+
+## Save a view
+
+When you fly or change the framing, the bar at the bottom shows **Camera not set**. The new view is not saved until you click one of these buttons:
+
+| Button | What it does |
+| --- | --- |
+| **Set camera** | Saves the view to the selected camera |
+| **Back to camera** | Drops the view and returns to the selected camera |
+| **New camera here** | Saves the view to a new camera, and leaves the selected one as it was |
+
+<Placeholder kind="Screenshot" shows="The bar with its three buttons and the text Camera not set." />
+
+:::caution
+If you close setup without clicking **Set camera**, the new view is lost.
+:::
+
+## Select a camera
+
+Click the camera's name at the top of the **Cameras** tab, and choose one from the list. The view moves to that camera. In setup, a camera's key also selects it.
+
+<Placeholder kind="Screenshot" shows="The open camera list, with several named cameras and their keys." />
+
+## Add a camera
+
+Click **Add**. The new camera starts with the default settings, 9 m from your character. If the view was not set, Cinema first saves it to the camera you had selected.
+
+To start from the view on screen instead, click **New camera here**.
+
+## Name a camera
+
+<Steps>
+
+1. Click the **Name** field.
+
+2. Type a name of up to 24 characters.
+
+3. Press <kbd>Enter</kbd> to keep it, or <kbd>Escape</kbd> to drop it.
+
+</Steps>
+
+A camera with an empty name shows its number.
+
+## Give a camera a key
+
+Cameras 1 to 5 start with <kbd>Right Ctrl</kbd> and <kbd>1</kbd> to <kbd>5</kbd> on the keypad. Later cameras start without a key.
+
+<Steps>
+
+1. Click the **Key** button. It now says **Press a key**.
+
+2. Press the key you want. You can hold <kbd>Shift</kbd>, <kbd>Ctrl</kbd>, or <kbd>Alt</kbd> with it.
+
+</Steps>
+
+<kbd>Backspace</kbd> removes the key, and <kbd>Escape</kbd> keeps the old one.
+
+- If another camera has that key, the key moves to this camera.
+- Cinema refuses the keys it uses itself, such as <kbd>Home</kbd>.
+- Cinema accepts a key that the game uses. Both then act on it.
+
+## Delete a camera
+
+Click **Delete**. The button changes to **Delete?**. Click it again to delete the selected camera and all its settings. This cannot be undone.
+
+The other cameras keep their numbers and keys. You cannot delete the last camera.
