@@ -3,7 +3,8 @@ title: Settings
 description: Every setting, its range, and its default.
 ---
 
-import Placeholder from "../../components/Placeholder.astro";
+import Shot from "../../components/Shot.astro";
+import settingsTab from "../../assets/settings-tab.webp";
 
 Cinema keeps all settings between worlds and game sessions, except where this page says otherwise.
 
@@ -42,7 +43,7 @@ These are on the **Settings** tab.
 | **Turn speed** | 30 to 360° a second | 120° a second |
 | **Transition time** | 0 to 5 s | 1 s |
 
-<Placeholder kind="Screenshot" shows="The Settings tab." />
+<Shot pictures={[{ image: settingsTab }]} caption="The Settings tab with the default values." width={420} />
 
 ## Switches at the bottom of the panel
 

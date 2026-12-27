@@ -5,6 +5,8 @@ description: Film your character, a villager, a creature, another player, or a f
 
 import { Steps } from "@astrojs/starlight/components";
 import Placeholder from "../../components/Placeholder.astro";
+import Shot from "../../components/Shot.astro";
+import pickSubject from "../../assets/pick-subject.webp";
 
 What a camera films is its **subject**. Each camera has its own, and a new camera films your character.
 
@@ -24,7 +26,7 @@ What a camera films is its **subject**. Each camera has its own, and a new camer
 
 The panel now shows the name of the subject. To film your own character again, click **Pick** and then click your character.
 
-<Placeholder kind="Screenshot" shows="The lit Pick button, with the pointer on a villager." />
+<Shot pictures={[{ image: pickSubject }]} caption="The Pick button is lit, and Cinema waits for a click on the new subject." />
 
 ## Film a villager, a creature, or another player
 

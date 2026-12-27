@@ -5,6 +5,8 @@ description: Place a camera, save its view, and switch to it while you play.
 
 import { Steps } from "@astrojs/starlight/components";
 import Placeholder from "../../components/Placeholder.astro";
+import Shot from "../../components/Shot.astro";
+import setup from "../../assets/setup.webp";
 
 You place a camera in **setup**, and then run it with a key while you play. The keys in this manual are the defaults.
 
@@ -22,7 +24,7 @@ You place a camera in **setup**, and then run it with a key while you play. The 
 
 You now play with Camera 1 on screen, and you keep control of your character. Press <kbd>Home</kbd> to go back to the game camera.
 
-<Placeholder kind="Screenshot" shows="Setup, with the panel at the left and the bar at the bottom." />
+<Shot pictures={[{ image: setup }]} caption="Setup, with the panel at the left, and the bar and the keys at the bottom." />
 
 [Fly the free camera](../fly-the-free-camera/) lists every key for flying.
 
